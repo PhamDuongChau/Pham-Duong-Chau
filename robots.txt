@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://phamduongchau.github.io/Pham-Duong-Chau/sitemap.xml
